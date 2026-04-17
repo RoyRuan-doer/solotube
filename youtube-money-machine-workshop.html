@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<!--
+  ============================================================
+  SALES PAGE: SoloTube
+  PRODUCT: 5 AI Agents cho YouTube Faceless
+  BRAND: SoloTube by Roy Ruan
+  PRICE: 1.789.000 VND (one-time, lifetime)
+  PALETTE: Pure Black (#000000) + Red accent (#EF4444) + Yellow price glow
+  FONT: Be Vietnam Pro
+  ============================================================
+-->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoloTube — 5 Nhân Viên AI Vận Hành Kênh YouTube Faceless 24/7</title>
+  <meta name="description" content="Hệ thống 5 AI Agent chuyên biệt giúp bạn xây kênh YouTube Faceless kiếm tiền tự động. Tạo 50-100 video/tháng. Không cần thuê người. Không cần code.">
+  <meta property="og:title" content="SoloTube — 5 Nhân Viên AI Cho YouTube Faceless">
+  <meta property="og:description" content="Đội ngũ 5 AI Agent chuyên biệt. Mỗi Agent 1 khâu kiếm tiền. Vận hành 24/7. Chỉ 1.789K.">
+  <meta property="og:type" content="website">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#EF4444',
+            'primary-light': '#F87171',
+            'primary-dark': '#DC2626',
+            dark: '#000000',
+            'dark-light': '#111111',
+            'dark-lighter': '#1A1A1A',
+            surface: '#0A0A0A',
+            gold: '#FBBF24',
+            'gold-light': '#FDE68A',
+          },
+          fontFamily: { sans: ['Be Vietnam Pro', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .gradient-hero {
+      background: linear-gradient(160deg, #000000 0%, #0A0A0A 40%, #000000 100%);
+    }
+
+    .gradient-cta {
+      background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+    }
+
+    .gradient-gold {
+      background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%);
+    }
+
+    .pulse-cta {
+      animation: pulse-btn 2s infinite;
+    }
+    @keyframes pulse-btn {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.5); }
+      50% { box-shadow: 0 0 0 14px rgba(239, 68, 68, 0); }
+    }
+
+    .glow-card {
+      transition: box-shadow 0.3s ease;
+    }
+    .glow-card:hover {
+      box-shadow: 0 0 30px rgba(239, 68, 68, 0.2);
+    }
+
+    .price-glow {
+      text-shadow: 0 0 20px rgba(251, 191, 36, 0.6), 0 0 40px rgba(251, 191, 36, 0.3), 0 0 60px rgba(251, 191, 36, 0.15);
+    }
+
+    .strikethrough {
+      text-decoration: line-through;
+      opacity: 0.5;
+    }
+
+    .loop-icon {
+      animation: spin-slow 8s linear infinite;
+    }
+    @keyframes spin-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    details summary::-webkit-details-marker { display: none; }
+    details summary { list-style: none; }
+
+    .sticky-cta {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      transform: translateY(100%); transition: transform 0.3s ease;
+    }
+    .sticky-cta.visible { transform: translateY(0); }
+  </style>
+</head>
+
+<body class="font-sans text-white bg-black antialiased">
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <a href="#" class="font-bold text-xl text-white">Solo<span class="text-primary">Tube</span></a>
+      <div class="hidden md:flex gap-6 text-sm font-medium text-gray-400">
+        <a href="#agents" class="hover:text-white transition-colors cursor-pointer">5 AI Agents</a>
+        <a href="#bonus" class="hover:text-white transition-colors cursor-pointer">Bonus</a>
+        <a href="#pricing" class="hover:text-white transition-colors cursor-pointer">Giá</a>
+        <a href="#faq" class="hover:text-white transition-colors cursor-pointer">FAQ</a>
+      </div>
+      <a href="#pricing" class="gradient-cta text-white px-5 py-2 rounded-lg font-semibold hover:opacity-90 transition-opacity cursor-pointer text-sm">
+        Sở Hữu Ngay
+      </a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ SECTION 1: HERO ═══════════════ -->
+  <section class="gradient-hero pt-28 pb-24 px-4 text-white">
+    <div class="max-w-4xl mx-auto text-center">
+
+      <div class="inline-block bg-primary/15 border border-primary/30 rounded-full px-5 py-2 text-sm font-medium mb-8 text-primary-light">
+        Hệ thống Solo YouTube &mdash; Giải phóng bạn, vận hành x10 hiệu suất
+      </div>
+
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-relaxed md:leading-relaxed lg:leading-relaxed mb-6">
+        Cách Một Người Tự Vận Hành<br>
+        <span class="text-primary">Kênh YouTube Faceless</span><br>
+        Kiếm Tiền Tự Động
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-400 mb-4 max-w-3xl mx-auto leading-relaxed">
+        <strong class="text-white">SoloTube</strong> &mdash; Đội ngũ <strong class="text-primary-light">5 Nhân Viên AI</strong> chuyên biệt, mỗi người chuyên 1 khâu kiếm tiền. Tạo 50&ndash;100 video/tháng. Không cần thuê người. Không cần code.
+      </p>
+
+      <p class="text-gray-500 mb-10 text-base">Bạn không thuê 5 người làm 5 việc. Bạn thuê <strong class="text-gray-300">5 chuyên gia &mdash; mỗi người 1 việc.</strong></p>
+
+      <a href="#pricing" class="inline-block gradient-cta text-white px-10 py-5 rounded-xl text-xl font-bold hover:opacity-90 transition-opacity cursor-pointer pulse-cta">
+        SỞ HỮU 5 NHÂN VIÊN AI &mdash; <span class="text-gold price-glow">1.789K</span>
+      </a>
+
+      <div class="flex flex-wrap justify-center gap-6 mt-8 text-sm text-gray-500">
+        <span>Truy cập trọn đời</span>
+        <span>|</span>
+        <span>Cập nhật miễn phí</span>
+        <span>|</span>
+        <span>Hoàn tiền 3 ngày</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 2: PROBLEM ═══════════════ -->
+  <section class="py-20 px-4 bg-black">
+    <div class="max-w-3xl mx-auto">
+
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white">
+        Dành 14 tiếng mỗi ngày&hellip;<br>nhưng kênh vẫn chết.
+      </h2>
+      <p class="text-center text-gray-400 mb-12">Bạn không phải người duy nhất. Hơn 80% người mua khóa học đều từ bỏ.</p>
+
+      <!-- Pain points -->
+      <div class="space-y-5 mb-12">
+        <div class="bg-white/5 rounded-xl p-6 border-l-4 border-red-500">
+          <p class="font-semibold text-lg text-white">Mua khóa học 10&ndash;20 triệu, thậm chí gần 100 triệu</p>
+          <p class="text-gray-400 mt-1">Xem 80&ndash;150 video. Hơn 40 giờ học. Làm theo từng bước. 6 tháng sau&hellip; vẫn chưa kiếm được tiền.</p>
+        </div>
+        <div class="bg-white/5 rounded-xl p-6 border-l-4 border-red-500">
+          <p class="font-semibold text-lg text-white">Bật kiếm tiền được thì kênh chết tràn lan</p>
+          <p class="text-gray-400 mt-1">Hỏi không vấn đáp. Học xong 3&ndash;4 tháng, học viên và khóa học đường ai nấy đi.</p>
+        </div>
+        <div class="bg-white/5 rounded-xl p-6 border-l-4 border-red-500">
+          <p class="font-semibold text-lg text-white">Thuê editor, tốn tiền &mdash; view vẫn không tăng</p>
+          <p class="text-gray-400 mt-1">Phải brief, phải sửa, tốn ngân sách. Bạn nghe "dùng tiền đổi thời gian" nhưng kết quả vẫn bằng 0.</p>
+        </div>
+        <div class="bg-white/5 rounded-xl p-6 border-l-4 border-red-500">
+          <p class="font-semibold text-lg text-white">Dựng 1 video mất 3&ndash;6 tiếng</p>
+          <p class="text-gray-400 mt-1">Thumbnail xấu, hook yếu, retention thấp. Biết sai nhưng không biết sửa ở đâu.</p>
+        </div>
+      </div>
+
+      <!-- The truth -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-8 mb-8">
+        <h3 class="text-xl font-bold text-primary-light mb-4">SỰ THẬT KHÔNG AI NÓI</h3>
+        <p class="text-gray-300 mb-4">YouTube Faceless <strong class="text-white">KHÔNG</strong> phải game của học nhiều, edit đẹp, hay chăm chỉ không đích đến.</p>
+        <p class="text-white text-lg font-semibold mb-4">Nó là game của: <span class="text-primary font-bold">System + Output + Optimization</span></p>
+        <p class="text-gray-400">Nhưng những gì bạn nhận được từ thị trường là: video quay sẵn, lý thuyết chung chung, không có hệ thống triển khai. Khóa học giá cao nhưng giá trị không tương xứng.</p>
+      </div>
+
+      <!-- What's killing your channel -->
+      <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-8 mb-8">
+        <h3 class="text-lg font-bold text-red-400 mb-4">NHỮNG GÌ ĐANG GIẾT KÊNH CỦA BẠN:</h3>
+        <div class="grid md:grid-cols-2 gap-3 text-red-300">
+          <p class="flex items-start gap-2"><span class="text-red-500 font-bold shrink-0">&#x2717;</span> Thumbnail xấu &rarr; CTR thấp</p>
+          <p class="flex items-start gap-2"><span class="text-red-500 font-bold shrink-0">&#x2717;</span> Hook yếu &rarr; người xem rời đi</p>
+          <p class="flex items-start gap-2"><span class="text-red-500 font-bold shrink-0">&#x2717;</span> Video không giữ được retention</p>
+          <p class="flex items-start gap-2"><span class="text-red-500 font-bold shrink-0">&#x2717;</span> Đăng không đủ số lượng</p>
+        </div>
+      </div>
+
+      <!-- The loop -->
+      <div class="text-center mb-8">
+        <p class="text-gray-400 mb-2">Rồi bạn cố: edit đẹp hơn, làm lâu hơn, mua thêm khóa khác&hellip;</p>
+        <p class="text-xl font-bold text-red-500">Mệt &rarr; Không kết quả &rarr; Nghi ngờ &rarr; Bỏ cuộc</p>
+      </div>
+
+      <!-- Key insight -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-8 text-center">
+        <h3 class="text-xl font-bold mb-4 text-white">ĐÂY LÀ ĐIỂM MẤU CHỐT</h3>
+        <p class="text-gray-300 text-lg mb-2">YouTube không trả tiền cho video đẹp.</p>
+        <p class="text-white text-xl font-bold">Nó trả tiền cho video: <span class="text-primary-light">giữ được người xem</span>, <span class="text-primary-light">có số lượng đủ lớn</span>, <span class="text-primary-light">được tối ưu đúng</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 3: SOLUTION — ORIGIN STORY ═══════════════ -->
+  <section class="py-20 px-4 bg-[#0A0A0A]">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-primary font-semibold text-lg mb-2">Giới thiệu tới bạn</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold text-white">
+          Solo<span class="text-primary">Tube</span>
+        </h2>
+        <p class="text-gray-400 mt-4 text-lg">Hệ thống Solo &amp; Đội Ngũ Nhân Viên AI &mdash; Giải phóng bạn, vận hành x10 hiệu suất</p>
+      </div>
+
+      <!-- Origin story -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-8 mb-10">
+        <p class="text-gray-300 leading-relaxed mb-4">
+          Trước đây, mình cũng giống bạn. Mua khóa học. Dùng ChatGPT mỗi ngày. Tự setup tool. Thử thuê freelancer. Mỗi cách giải quyết được một phần. Nhưng không cách nào giải quyết được cái gốc:
+        </p>
+        <p class="text-xl font-bold text-white mb-4">
+          Mình vẫn là người phải thực hiện mọi thứ. Chỉ là bằng công cụ khác nhau thôi.
+        </p>
+        <p class="text-gray-300 leading-relaxed mb-4">
+          12&ndash;16 tiếng/ngày. Thu nhập dậm chân tại chỗ. Kênh chết. Tốn gần <strong class="text-primary font-bold">300 triệu cho 6 tháng</strong> mà không lợi nhuận.
+        </p>
+        <p class="text-gray-300 leading-relaxed mb-4">
+          Cho đến khi mình hiểu ra: muốn scale thì phải <strong class="text-white">xây hệ thống bền vững</strong>. Phải tăng được biên độ cơ hội kênh thành công cao hơn.
+        </p>
+        <p class="text-primary font-bold text-lg">
+          Đó là lúc mình xây SoloTube: đội ngũ 5 nhân viên AI, mỗi người chuyên 1 khâu kiếm tiền.
+        </p>
+      </div>
+
+      <!-- After results -->
+      <div class="grid md:grid-cols-3 gap-6 mb-10">
+        <div class="bg-white/5 border border-white/10 rounded-xl p-6 text-center">
+          <p class="text-3xl font-extrabold text-primary mb-2">6h/ngày</p>
+          <p class="text-gray-400 text-sm">Thay vì 14&ndash;16h. Chỉ làm việc có giá trị cao.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-xl p-6 text-center">
+          <p class="text-3xl font-extrabold text-primary mb-2">3 kênh</p>
+          <p class="text-gray-400 text-sm">Scale trong thời gian ngắn nhất từ kho MEGA SOURCE.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-xl p-6 text-center">
+          <p class="text-3xl font-extrabold text-primary mb-2">24/7</p>
+          <p class="text-gray-400 text-sm">AI tạo kịch bản, video, SEO. Mình chỉ duyệt.</p>
+        </div>
+      </div>
+
+      <!-- Question -->
+      <div class="bg-primary/10 border border-primary/20 rounded-2xl p-8 text-center">
+        <p class="text-lg text-gray-300 leading-relaxed">
+          Nếu bạn sở hữu SoloTube và 5 nhân viên AI này&hellip;<br>
+          <strong class="text-white text-xl">Bạn sẽ lấy lại bao nhiêu giờ mỗi ngày?</strong><br>
+          <span class="text-gray-400">Bao nhiêu doanh thu bị mất sẽ được thu hồi? Bao nhiêu thời gian dành lại cho gia đình, sức khỏe, hay những dự án lớn hơn?</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 4: 5 AI AGENTS ═══════════════ -->
+  <section id="agents" class="py-20 px-4 bg-black text-white">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-4">
+        <p class="text-primary-light font-semibold mb-2">SoloTube</p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-2">5 "Nhân Viên AI" &mdash; 5 Khâu Kiếm Tiền</h2>
+        <p class="text-gray-400">Chạy cho bạn 24/7. Không lương. Không nghỉ phép.</p>
+      </div>
+
+      <p class="text-center text-gray-500 mb-12 max-w-2xl mx-auto">
+        Mỗi Agent được huấn luyện với prompt chuyên biệt, workflow riêng, và ngữ cảnh sâu cho đúng 1 khâu. Không phải 1 AI "biết tuốt nhưng làm gì cũng nông".
+      </p>
+
+      <div class="space-y-6">
+
+        <!-- Agent 1: Research -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 glow-card flex flex-col md:flex-row gap-6">
+          <div class="w-16 h-16 bg-primary/20 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-8 h-8 text-primary-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-primary-light mb-1">Agent 1: RESEARCH</h3>
+            <p class="text-gray-400 text-sm mb-3">Nghiên cứu thị trường &amp; phân tích đối thủ</p>
+            <p class="text-gray-300 leading-relaxed">Phân tích xu hướng ngách tiềm năng, nghiên cứu đối thủ, tìm đề tài khán giả thật sự quan tâm. Không phải đoán mò &mdash; ra quyết định dựa trên data.</p>
+          </div>
+        </div>
+
+        <!-- Agent 2: Scriptwriter -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 glow-card flex flex-col md:flex-row gap-6">
+          <div class="w-16 h-16 bg-primary/20 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-8 h-8 text-primary-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-primary-light mb-1">Agent 2: SCRIPTWRITER</h3>
+            <p class="text-gray-400 text-sm mb-3">Viết kịch bản thu hút &amp; giữ chân khán giả</p>
+            <p class="text-gray-300 leading-relaxed">Lên dàn ý, viết kịch bản với Hook mạnh, nhịp retention viết theo đúng tâm lý đối tượng khán giả. Biết phân tích đâu là điểm giữ chân, đâu là điểm rời bỏ.</p>
+          </div>
+        </div>
+
+        <!-- Agent 3: Editor -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 glow-card flex flex-col md:flex-row gap-6">
+          <div class="w-16 h-16 bg-primary/20 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-8 h-8 text-primary-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-primary-light mb-1">Agent 3: EDITOR</h3>
+            <p class="text-gray-400 text-sm mb-3">Dựng video theo kịch bản</p>
+            <p class="text-gray-300 leading-relaxed">Tìm source tài nguyên/stock, dựng video theo kịch bản đã viết. Không cần bạn edit &mdash; AI xử lý từ footage đến thành phẩm.</p>
+          </div>
+        </div>
+
+        <!-- Agent 4: SEO -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 glow-card flex flex-col md:flex-row gap-6">
+          <div class="w-16 h-16 bg-primary/20 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-8 h-8 text-primary-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-primary-light mb-1">Agent 4: SEO</h3>
+            <p class="text-gray-400 text-sm mb-3">Tối ưu video trước &amp; sau khi đăng</p>
+            <p class="text-gray-300 leading-relaxed">Tạo title, description, tags, pin comment. Gợi ý chiến lược content kích thích thuật toán YouTube trong 24 giờ đầu. Bình luận tự được phản hồi tự nhiên.</p>
+          </div>
+        </div>
+
+        <!-- Agent 5: Insights -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 glow-card flex flex-col md:flex-row gap-6">
+          <div class="w-16 h-16 bg-primary/20 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-8 h-8 text-primary-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-primary-light mb-1">Agent 5: INSIGHTS</h3>
+            <p class="text-gray-400 text-sm mb-3">Phân tích dữ liệu &amp; đề xuất cải thiện</p>
+            <p class="text-gray-300 leading-relaxed">Đo lường hiệu quả, phân tích data kênh, đề xuất cải thiện chất lượng video. Mọi quyết định dựa trên con số thực &mdash; không cảm tính.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Result summary -->
+      <div class="mt-12 bg-primary/10 border border-primary/30 rounded-2xl p-8 text-center">
+        <p class="text-gray-300 mb-2">Mỗi Agent nhớ ngữ cảnh của bạn. Hiểu kênh, hiểu giọng thương hiệu, hiểu đối tượng.</p>
+        <p class="text-white text-xl font-bold mb-4">Kết quả: Tạo 50&ndash;100 video/tháng. Tiết kiệm ~50 triệu/tháng. Có thể scale.</p>
+        <p class="text-gray-400 text-sm">Không cần bạn edit. Không phụ thuộc cảm hứng. Hoạt động 24/7.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 5: WHAT THIS IS NOT ═══════════════ -->
+  <section class="py-20 px-4 bg-[#0A0A0A]">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12 text-white">Bạn Sẽ Nhận Được Gì?</h2>
+
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
+          <h3 class="font-bold text-red-400 mb-4">KHÔNG PHẢI:</h3>
+          <ul class="space-y-3 text-gray-300 text-sm">
+            <li class="flex items-start gap-2"><span class="text-red-500 font-bold shrink-0">&#x2717;</span> Chatbot hỏi đi hỏi lại mỗi lần</li>
+            <li class="flex items-start gap-2"><span class="text-red-500 font-bold shrink-0">&#x2717;</span> Khóa học 40 video mất 3&ndash;6 tháng mới áp dụng</li>
+            <li class="flex items-start gap-2"><span class="text-red-500 font-bold shrink-0">&#x2717;</span> Tool cần kỹ năng code/kỹ thuật để thiết lập</li>
+          </ul>
+        </div>
+        <div class="bg-green-900/20 rounded-xl p-6 border border-green-500/30">
+          <h3 class="font-bold text-green-400 mb-4">ĐÂY LÀ:</h3>
+          <ul class="space-y-3 text-gray-300 text-sm">
+            <li class="flex items-start gap-2"><span class="text-green-400 font-bold shrink-0">&#x2713;</span> 5 AI Agent đóng gói chuyên sâu, có tính hệ thống</li>
+            <li class="flex items-start gap-2"><span class="text-green-400 font-bold shrink-0">&#x2713;</span> Không cần hiểu mã nguồn, không cần prompt engineering</li>
+            <li class="flex items-start gap-2"><span class="text-green-400 font-bold shrink-0">&#x2713;</span> Chỉ cần giao việc &mdash; và nhận kết quả</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Is this for you? -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-8">
+        <h3 class="text-xl font-bold text-center mb-6 text-primary-light">Roy nói nhỏ điều này với bạn:</h3>
+        <p class="text-gray-400 text-center mb-6">Nếu bạn nói "Đúng" với bất kỳ câu nào dưới đây&hellip; SoloTube là dành cho bạn.</p>
+        <div class="space-y-4">
+          <div class="flex items-start gap-3 bg-white/5 rounded-lg p-4">
+            <span class="text-primary-light font-bold shrink-0 mt-0.5">?</span>
+            <p class="text-gray-300">Làm việc quá nhiều nhưng thu nhập từ YouTube vẫn không ổn định?</p>
+          </div>
+          <div class="flex items-start gap-3 bg-white/5 rounded-lg p-4">
+            <span class="text-primary-light font-bold shrink-0 mt-0.5">?</span>
+            <p class="text-gray-300">Muốn mở rộng kênh nhưng không có thời gian và ngân sách?</p>
+          </div>
+          <div class="flex items-start gap-3 bg-white/5 rounded-lg p-4">
+            <span class="text-primary-light font-bold shrink-0 mt-0.5">?</span>
+            <p class="text-gray-300">Nghe nhiều về AI, về Tool tự động nhưng không biết bắt đầu từ đâu?</p>
+          </div>
+          <div class="flex items-start gap-3 bg-white/5 rounded-lg p-4">
+            <span class="text-primary-light font-bold shrink-0 mt-0.5">?</span>
+            <p class="text-gray-300">Đang đổi 100% thời gian để vận hành, 0% thời gian để phát triển &mdash; trở thành "nhân viên" của chính mình?</p>
+          </div>
+          <div class="flex items-start gap-3 bg-white/5 rounded-lg p-4">
+            <span class="text-primary-light font-bold shrink-0 mt-0.5">?</span>
+            <p class="text-gray-300">Hy sinh sức khỏe, thời gian gia đình chỉ để giữ kênh hoạt động &mdash; và biết cách này không bền vững?</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 6: BONUSES ═══════════════ -->
+  <section id="bonus" class="py-20 px-4 bg-black">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white">Và Bạn Còn Nhận Được 4 BONUS</h2>
+      <p class="text-center text-gray-400 mb-12">Tổng giá trị bonus: <strong class="text-primary font-bold">15.000.000+ VND</strong> &mdash; MIỄN PHÍ khi mua hôm nay.</p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Bonus 1 -->
+        <div class="bg-gradient-to-br from-red-600 to-red-800 border border-red-500/30 rounded-2xl p-5 hover:from-red-500 hover:to-red-700 transition-all">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center text-red-600 font-bold text-base shrink-0">1</div>
+            <div>
+              <h3 class="font-bold text-base text-white">E-Learning Training</h3>
+              <p class="text-xs text-red-200">Giá trị: 5.000.000 VND</p>
+            </div>
+          </div>
+          <p class="text-red-100 text-sm leading-relaxed mb-3">Hệ thống bài học online chi tiết cách cài đặt và sử dụng từng Agent cho ngách Youtube. Từ A&ndash;Z, không cần kiến thức kỹ thuật/lập trình.</p>
+          <ul class="text-sm text-white space-y-1">
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Video bài giảng cho từng Agent</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Hướng dẫn tùy chỉnh theo ngách key của bạn</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Best practices &amp; tips từ người dùng thực tế</li>
+          </ul>
+        </div>
+
+        <!-- Bonus 2 -->
+        <div class="bg-gradient-to-br from-red-600 to-red-800 border border-red-500/30 rounded-2xl p-5 hover:from-red-500 hover:to-red-700 transition-all">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center text-red-600 font-bold text-base shrink-0">2</div>
+            <div>
+              <h3 class="font-bold text-base text-white">Cộng Đồng Hỗ Trợ</h3>
+              <p class="text-xs text-red-200">Giá trị: Vô giá</p>
+            </div>
+          </div>
+          <p class="text-red-100 text-sm leading-relaxed mb-3">Tham gia cộng đồng thành viên. Hỏi đáp, chia sẻ kinh nghiệm, nhận support trực tiếp.</p>
+          <ul class="text-sm text-white space-y-1">
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Hỗ trợ 24/7 từ cộng đồng</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Case study từ thành viên</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Cập nhật tips &amp; kỹ năng mới</li>
+          </ul>
+        </div>
+
+        <!-- Bonus 3 -->
+        <div class="bg-gradient-to-br from-red-600 to-red-800 border border-red-500/30 rounded-2xl p-5 hover:from-red-500 hover:to-red-700 transition-all">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center text-red-600 font-bold text-base shrink-0">3</div>
+            <div>
+              <h3 class="font-bold text-base text-white">Lifetime Updates</h3>
+              <p class="text-xs text-red-200">Giá trị: 5.000.000+ VND</p>
+            </div>
+          </div>
+          <p class="text-red-100 text-sm leading-relaxed mb-3">AI thay đổi liên tục. Khi có update mới, thuật toán mới, bạn được cập nhật miễn phí &mdash; trọn đời.</p>
+          <ul class="text-sm text-white space-y-1">
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Cập nhật AI Agent mới miễn phí</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Case study &amp; tài liệu tham khảo</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Không phí ẩn, không subscription</li>
+          </ul>
+        </div>
+
+        <!-- Bonus 4 -->
+        <div class="bg-gradient-to-br from-red-600 to-red-800 border border-red-500/30 rounded-2xl p-5 hover:from-red-500 hover:to-red-700 transition-all">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center text-red-600 font-bold text-base shrink-0">4</div>
+            <div>
+              <h3 class="font-bold text-base text-white">Trending File</h3>
+              <p class="text-xs text-red-200">Giá trị: 5.000.000+ VND</p>
+            </div>
+          </div>
+          <p class="text-red-100 text-sm leading-relaxed mb-3">Xu hướng thay đổi liên tục. Bạn sẽ được cập nhật file trending hàng quý &mdash; miễn phí.</p>
+          <ul class="text-sm text-white space-y-1">
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> File cập nhật trending hàng quý</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Phân tích xu hướng ngách mới</li>
+            <li class="flex items-start gap-2"><span class="text-gold shrink-0">&#x2713;</span> Gợi ý đề tài tiềm năng</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bonus CTA -->
+      <div class="text-center mt-12">
+        <p class="text-xl text-white font-semibold mb-6">Bạn nhận được <span class="text-gold price-glow font-bold">MIỄN PHÍ</span> khi mua SoloTube Business hôm nay.</p>
+        <a href="#pricing" class="inline-block gradient-cta text-white px-12 py-5 rounded-xl text-xl font-bold hover:opacity-90 transition-opacity cursor-pointer pulse-cta">
+          SỞ HỮU SOLOTUBE BUSINESS NGAY
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 7: PRICING ═══════════════ -->
+  <section id="pricing" class="py-20 px-4 bg-[#0A0A0A]">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-primary font-semibold mb-2">GIÁ RA MẮT ĐẶC BIỆT</p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Sở Hữu 5 Nhân Viên AI Ngay Hôm Nay</h2>
+      </div>
+
+      <!-- Cost comparison -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-8 mb-8">
+        <h3 class="font-bold text-lg mb-6 text-center text-white">Nếu bạn thuê người cho 5 khâu kiếm tiền:</h3>
+        <div class="space-y-3 max-w-md mx-auto">
+          <div class="flex justify-between"><span class="text-gray-400">Content Writer</span><span class="font-semibold text-white">8&ndash;12 triệu/tháng</span></div>
+          <div class="flex justify-between"><span class="text-gray-400">Editor</span><span class="font-semibold text-white">10&ndash;15 triệu/tháng</span></div>
+          <div class="flex justify-between"><span class="text-gray-400">Designer</span><span class="font-semibold text-white">8&ndash;12 triệu/tháng</span></div>
+          <div class="flex justify-between"><span class="text-gray-400">Quản trị kênh</span><span class="font-semibold text-white">12&ndash;18 triệu/tháng</span></div>
+          <div class="border-t border-white/20 pt-3 flex justify-between">
+            <span class="font-bold text-red-400">Tổng mỗi tháng:</span>
+            <span class="font-bold text-red-400">38&ndash;57 triệu</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pricing card -->
+      <div class="bg-white/5 border border-white/10 text-white rounded-2xl p-8 md:p-12 text-center relative overflow-hidden">
+        <div class="absolute top-0 right-0 gradient-cta text-white text-xs font-bold px-6 py-2 rounded-bl-2xl">RA MẮT</div>
+
+        <p class="text-gray-400 mb-2">Giá trị thực tế:</p>
+        <p class="text-3xl font-bold strikethrough text-gray-500 mb-6">20.000.000đ</p>
+
+        <p class="text-gray-400 mb-2">Hôm nay bạn chỉ cần đầu tư:</p>
+        <p class="text-6xl md:text-7xl font-extrabold text-gold mb-2 price-glow">1.789.000đ</p>
+        <p class="text-gray-400 mb-8">Truy cập trọn đời + Cập nhật miễn phí</p>
+
+        <!-- What you get recap -->
+        <div class="text-left bg-white/5 rounded-xl p-6 mb-8 space-y-2 text-sm">
+          <p class="flex items-center gap-2"><span class="text-green-400">&#x2713;</span> 5 AI Agent chuyên biệt (Research, Scriptwriter, Editor, SEO, Insights)</p>
+          <p class="flex items-center gap-2"><span class="text-green-400">&#x2713;</span> BONUS 1: E-Learning Training (5.000.000đ)</p>
+          <p class="flex items-center gap-2"><span class="text-green-400">&#x2713;</span> BONUS 2: Cộng Đồng Hỗ Trợ (Vô giá)</p>
+          <p class="flex items-center gap-2"><span class="text-green-400">&#x2713;</span> BONUS 3: Lifetime Updates (5.000.000đ+)</p>
+          <p class="flex items-center gap-2"><span class="text-green-400">&#x2713;</span> BONUS 4: Trending File hàng quý (5.000.000đ+)</p>
+          <p class="flex items-center gap-2"><span class="text-green-400">&#x2713;</span> Bảo đảm hoàn tiền 3 ngày</p>
+        </div>
+
+        <a onclick="showPaymentModal()" class="inline-block gradient-cta text-white px-12 py-5 rounded-xl text-xl font-bold hover:opacity-90 transition-opacity cursor-pointer pulse-cta w-full md:w-auto">
+          SỞ HỮU SOLOTUBE NGAY
+        </a>
+
+        <div class="flex flex-wrap justify-center gap-4 mt-6 text-sm text-gray-500">
+          <span>VietQR</span><span>MoMo</span><span>ZaloPay</span><span>Chuyển khoản</span>
+        </div>
+
+        <!-- Differentiator -->
+        <div class="mt-8 bg-white/5 border border-white/10 rounded-xl p-6">
+          <h3 class="font-bold text-lg mb-3">KHÁC BIỆT LỚN NHẤT</h3>
+          <div class="grid grid-cols-2 gap-4 text-sm">
+            <div class="text-left">
+              <p class="text-gray-500 mb-1">Khóa học khác:</p>
+              <p class="text-gray-400">Dạy bạn cách làm</p>
+            </div>
+            <div class="text-left">
+              <p class="text-primary-light mb-1">SoloTube:</p>
+              <p class="text-white font-semibold">Làm cùng bạn &amp; build system cho bạn</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 8: GUARANTEE ═══════════════ -->
+  <section class="py-16 px-4 bg-black">
+    <div class="max-w-3xl mx-auto text-center">
+      <svg class="w-16 h-16 text-green-400 mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+
+      <h2 class="text-3xl font-bold text-green-400 mb-4">Bảo Đảm 100% Hoàn Tiền Trong 3 Ngày</h2>
+
+      <p class="text-lg text-gray-300 leading-relaxed max-w-2xl mx-auto mb-4">
+        Bạn có 3 ngày để thực hành theo video và hệ thống bên trong. Nếu bạn đã làm theo hướng dẫn mà kết quả không như mô tả &mdash; hoàn tiền 100%.
+      </p>
+
+      <p class="text-green-400 font-semibold mb-4">
+        Điều kiện: Hoàn thành Ngày 1 trong lộ trình. Nếu output không như mô tả &mdash; hoàn tiền 100% trong 24h.
+      </p>
+
+      <p class="text-gray-400 text-sm">
+        Tại sao dám đảm bảo? Vì khi bạn thực sự làm theo, bạn sẽ thấy kết quả. 5 AI Agent này đã giúp tiết kiệm hàng chục giờ mỗi tuần.
+      </p>
+      <p class="text-green-400 text-sm mt-2">
+        Liên hệ: <strong>royruan@solotube.vn</strong> &mdash; Xử lý hoàn tiền trong 24h.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 9: FAQ ═══════════════ -->
+  <section id="faq" class="py-20 px-4 bg-[#0A0A0A]">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-white">Câu Hỏi Thường Gặp</h2>
+
+      <div class="space-y-4">
+        <details class="group bg-white/5 rounded-xl border border-white/10" open>
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-white">
+            Tôi không biết gì về AI, có dùng được không?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-gray-400">Hoàn toàn được. Mỗi Agent đã được đóng gói sẵn. Không cần prompt engineering, không cần code. Bonus E-Learning Training hướng dẫn từ A&ndash;Z cách cài đặt và sử dụng.</div>
+        </details>
+
+        <details class="group bg-white/5 rounded-xl border border-white/10">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-white">
+            Khác gì với dùng ChatGPT/Claude trực tiếp?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-gray-400">ChatGPT/Claude là 1 AI "biết tuốt nhưng làm gì cũng nông". SoloTube là 5 Agent chuyên biệt &mdash; mỗi Agent được huấn luyện riêng, có workflow riêng, nhớ ngữ cảnh kênh của bạn. Kết quả chuyên sâu hơn gấp nhiều lần.</div>
+        </details>
+
+        <details class="group bg-white/5 rounded-xl border border-white/10">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-white">
+            1.789K có đắt không so với khóa học YouTube khác?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-gray-400">Hầu hết khóa học YouTube faceless giá 10&ndash;20 triệu, thậm chí gần 100 triệu &mdash; và chỉ dạy lý thuyết. SoloTube là hệ thống AI hoạt động thay bạn, truy cập trọn đời, chỉ 1.789K. Nếu thuê người, bạn tốn 38&ndash;57 triệu/tháng.</div>
+        </details>
+
+        <details class="group bg-white/5 rounded-xl border border-white/10">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-white">
+            Có thật sự tạo được 50&ndash;100 video/tháng?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-gray-400">Có. Với hệ thống 5 Agent chuyên biệt, mỗi khâu được tự động hóa. Bạn không cần edit, không cần viết script tay. Chỉ cần duyệt output. Số lượng phụ thuộc vào niche và thời lượng video, nhưng 2&ndash;3 video/ngày là hoàn toàn khả thi.</div>
+        </details>
+
+        <details class="group bg-white/5 rounded-xl border border-white/10">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-white">
+            Nếu không hài lòng thì sao?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-gray-400">Hoàn tiền 100% trong 3 ngày. Hoàn thành Ngày 1 trong lộ trình, nếu output không như mô tả &mdash; email royruan@solotube.vn, xử lý trong 24h. Không rủi ro.</div>
+        </details>
+
+        <details class="group bg-white/5 rounded-xl border border-white/10">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-white">
+            Có cần trả phí hàng tháng không?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-gray-400">Không. Thanh toán 1 lần, truy cập trọn đời. Cập nhật miễn phí. Không phí ẩn, không subscription.</div>
+        </details>
+
+        <details class="group bg-white/5 rounded-xl border border-white/10">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-white">
+            Đây là khóa học hay phần mềm?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-gray-400">Đây là bộ 5 AI Agent &mdash; hệ thống nhân viên AI đã được đóng gói chuyên sâu. Kèm E-Learning Training để hướng dẫn sử dụng. Không phải khóa học lý thuyết 40 video. Không phải phần mềm cần cài đặt phức tạp.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SECTION 10: FINAL CTA ═══════════════ -->
+  <section class="py-20 px-4 gradient-hero text-white">
+    <div class="max-w-3xl mx-auto text-center">
+
+      <h2 class="text-3xl md:text-4xl font-bold mb-8">Bạn Có 2 Lựa Chọn Ngay Lúc Này</h2>
+
+      <div class="grid md:grid-cols-2 gap-6 mb-12 text-left">
+        <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+          <h3 class="font-bold text-red-400 mb-3 text-lg">Tiếp tục như cũ:</h3>
+          <p class="text-gray-400 leading-relaxed">14 tiếng/ngày. Tự edit. Tự viết script. Tự mò SEO. Kênh vẫn chết. Hoặc tốn 38&ndash;57 triệu/tháng thuê người mà vẫn không scale được.</p>
+        </div>
+        <div class="bg-primary/15 border border-primary/30 rounded-xl p-6">
+          <h3 class="font-bold text-primary-light mb-3 text-lg">Sở hữu SoloTube:</h3>
+          <p class="text-gray-200 leading-relaxed">5 nhân viên AI chạy 24/7. 50&ndash;100 video/tháng. 6h/ngày thay vì 14h. Scale nhiều kênh. Và lấy lại thời gian cho gia đình.</p>
+        </div>
+      </div>
+
+      <a onclick="showPaymentModal()" class="inline-block gradient-cta text-white px-12 py-5 rounded-xl text-xl font-bold hover:opacity-90 transition-opacity cursor-pointer pulse-cta">
+        SỞ HỮU 5 NHÂN VIÊN AI &mdash; 1.789.000đ
+      </a>
+
+      <div class="flex flex-wrap justify-center gap-4 mt-6 text-sm text-gray-500">
+        <span>Thanh toán an toàn</span>
+        <span>|</span>
+        <span>Truy cập trọn đời</span>
+        <span>|</span>
+        <span>Hoàn tiền 3 ngày</span>
+      </div>
+
+      <div class="mt-12 text-left bg-white/5 rounded-xl p-6 border border-white/10">
+        <p class="text-gray-300 leading-relaxed mb-4">
+          <strong class="text-white">P.S.</strong> Bạn đã tốn 10&ndash;100 triệu cho khóa học. Đã tốn hàng trăm giờ tự mò. Đã thử thuê người mà vẫn không scale. SoloTube là hệ thống cuối cùng bạn cần &mdash; vì nó không dạy bạn làm. Nó <strong class="text-primary-light">làm cùng bạn</strong>.
+        </p>
+        <p class="text-gray-300 leading-relaxed">
+          <strong class="text-white">P.P.S.</strong> Hoàn tiền 100% trong 3 ngày. Bạn không có gì để mất. Chỉ có hàng chục giờ mỗi tuần và doanh thu YouTube để ĐƯỢC.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PAYMENT MODAL ═══════════════ -->
+  <div id="paymentModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-[60] p-4">
+    <div class="bg-[#111] border border-white/10 rounded-2xl w-full max-w-lg relative overflow-hidden max-h-[90vh] overflow-y-auto">
+
+      <!-- Close -->
+      <button onclick="hidePaymentModal()" class="absolute top-4 right-4 text-gray-500 hover:text-white transition-colors text-2xl font-bold z-10 cursor-pointer">&times;</button>
+
+      <!-- Step 1: Form -->
+      <div id="payStep1" class="p-6 md:p-8">
+        <div class="text-center mb-6">
+          <p class="text-primary font-semibold text-sm mb-1">SoloTube &mdash; 5 Nhân Viên AI</p>
+          <h3 class="text-2xl font-bold text-white">Đăng Ký Sở Hữu</h3>
+          <p class="text-gold font-extrabold text-3xl mt-2 price-glow">1.789.000đ</p>
+          <p class="text-gray-500 text-sm mt-1">Thanh toán 1 lần &bull; Trọn đời</p>
+        </div>
+
+        <form id="paymentForm" class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-300 mb-1">Họ và tên <span class="text-red-400">*</span></label>
+            <input type="text" id="custName" required placeholder="Nguyễn Văn A"
+              class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/30 transition-colors" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-300 mb-1">Email <span class="text-red-400">*</span></label>
+            <input type="email" id="custEmail" required placeholder="email@example.com"
+              class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/30 transition-colors" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-300 mb-1">Số điện thoại <span class="text-red-400">*</span></label>
+            <input type="tel" id="custPhone" required placeholder="0912 345 678"
+              class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/30 transition-colors" />
+          </div>
+
+          <button type="submit"
+            class="w-full gradient-cta text-white py-4 rounded-xl text-lg font-bold hover:opacity-90 transition-opacity cursor-pointer pulse-cta mt-2">
+            TIẾP TỤC THANH TOÁN
+          </button>
+        </form>
+
+        <p class="text-center text-gray-600 text-xs mt-4">Thông tin được bảo mật. Chỉ dùng để giao sản phẩm.</p>
+      </div>
+
+      <!-- Step 2: QR Payment -->
+      <div id="payStep2" class="hidden p-6 md:p-8">
+        <div class="text-center mb-5">
+          <p class="text-green-400 font-semibold text-sm mb-1">&#x2713; Đã xác nhận thông tin</p>
+          <h3 class="text-xl font-bold text-white">Quét Mã QR Để Thanh Toán</h3>
+          <p class="text-gray-400 text-sm mt-1">Mở app ngân hàng &rarr; Quét QR &rarr; Xác nhận</p>
+        </div>
+
+        <!-- QR Code -->
+        <div class="bg-white rounded-xl p-4 mx-auto w-fit mb-5">
+          <img id="qrCodeImg"
+            src="https://qr.sepay.vn/img?acc=005853869999&bank=MBBank&amount=1789000&des=SOLOTUBE&template=compact"
+            alt="Mã QR Thanh Toán" class="w-52 h-52 mx-auto" />
+        </div>
+
+        <!-- Bank details -->
+        <div class="bg-white/5 border border-white/10 rounded-xl p-4 mb-5 text-sm">
+          <h4 class="text-white font-semibold mb-3 text-center">Thông tin chuyển khoản</h4>
+          <div class="space-y-2">
+            <div class="flex justify-between">
+              <span class="text-gray-400">Ngân hàng:</span>
+              <span class="text-white font-medium">MB Bank</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-400">Số tài khoản:</span>
+              <span class="text-white font-medium font-mono">005853869999</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-400">Chủ tài khoản:</span>
+              <span class="text-white font-medium">NGUYEN LINH ANH THU</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-400">Số tiền:</span>
+              <span class="text-gold font-bold price-glow">1.789.000đ</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-400">Nội dung CK:</span>
+              <span id="transferContent" class="text-primary font-bold font-mono">SOLOTUBE</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Important note -->
+        <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-4 mb-5 text-sm">
+          <p class="text-red-400 font-semibold mb-1">Lưu ý quan trọng:</p>
+          <p class="text-gray-300">Nhập đúng <strong class="text-white">nội dung chuyển khoản</strong> để hệ thống tự động xác nhận. Sản phẩm được gửi qua email trong vòng <strong class="text-white">5&ndash;15 phút</strong> sau khi thanh toán.</p>
+        </div>
+
+        <!-- Support -->
+        <div class="bg-white/5 border border-white/10 rounded-xl p-4 text-center text-sm">
+          <p class="text-gray-400">Cần hỗ trợ? Liên hệ ngay:</p>
+          <p class="text-white font-semibold mt-1">royruan@solotube.vn</p>
+        </div>
+
+        <!-- Back button -->
+        <button onclick="showStep1()" class="w-full mt-4 bg-white/5 border border-white/10 text-gray-400 py-3 rounded-xl text-sm font-medium hover:text-white hover:border-white/20 transition-colors cursor-pointer">
+          &larr; Quay lại sửa thông tin
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="bg-black text-gray-500 py-10 px-4 border-t border-white/5">
+    <div class="max-w-4xl mx-auto text-center text-sm space-y-4">
+      <div class="flex flex-wrap justify-center gap-6">
+        <span>VietQR</span><span>MoMo</span><span>ZaloPay</span><span>Chuyển khoản</span><span>Hoàn tiền 3 ngày</span>
+      </div>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#" class="hover:text-white transition-colors cursor-pointer">Refund Policy</a>
+        <span>|</span>
+        <a href="#" class="hover:text-white transition-colors cursor-pointer">Terms of Service</a>
+        <span>|</span>
+        <a href="mailto:royruan@solotube.vn" class="hover:text-white transition-colors cursor-pointer">royruan@solotube.vn</a>
+      </div>
+      <p>&copy; 2026 SoloTube by Roy Ruan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ STICKY MOBILE CTA ═══════════════ -->
+  <div id="stickyCta" class="sticky-cta bg-black/95 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.3)] px-4 py-3 md:hidden border-t border-white/10">
+    <a href="#pricing" class="block text-center gradient-cta text-white px-6 py-3.5 rounded-lg font-bold hover:opacity-90 transition-opacity cursor-pointer">
+      SỞ HỮU NGAY &mdash; 1.789K
+    </a>
+  </div>
+
+  <!-- ═══════════════ SCRIPTS ═══════════════ -->
+  <script>
+    // --- Sticky CTA ---
+    const stickyCta = document.getElementById('stickyCta');
+    window.addEventListener('scroll', () => {
+      stickyCta.classList.toggle('visible', window.scrollY > 600);
+    });
+
+    // --- Smooth scroll ---
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    // --- Payment Modal ---
+    const modal = document.getElementById('paymentModal');
+    const step1 = document.getElementById('payStep1');
+    const step2 = document.getElementById('payStep2');
+    const form = document.getElementById('paymentForm');
+
+    function showPaymentModal() {
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      showStep1();
+    }
+
+    function hidePaymentModal() {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function showStep1() {
+      step1.classList.remove('hidden');
+      step2.classList.add('hidden');
+    }
+
+    function showStep2() {
+      step1.classList.add('hidden');
+      step2.classList.remove('hidden');
+    }
+
+    // Close on overlay click
+    modal.addEventListener('click', e => {
+      if (e.target === modal) hidePaymentModal();
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') hidePaymentModal();
+    });
+
+    // Form submit → generate QR
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const email = document.getElementById('custEmail').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+
+      if (!name || !email || !phone) return;
+
+      // Generate unique transfer content
+      const orderCode = 'ST' + Date.now().toString(36).toUpperCase();
+      const transferDes = 'SOLOTUBE ' + orderCode;
+
+      // Update QR code with dynamic description
+      const qrParams = new URLSearchParams({
+        acc: '005853869999',
+        bank: 'MBBank',
+        amount: '1789000',
+        des: transferDes,
+        template: 'compact'
+      });
+      document.getElementById('qrCodeImg').src = 'https://qr.sepay.vn/img?' + qrParams;
+
+      // Update transfer content display
+      document.getElementById('transferContent').textContent = transferDes;
+
+      // Show step 2
+      showStep2();
+    });
+  </script>
+
+</body>
+</html>
